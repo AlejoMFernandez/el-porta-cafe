@@ -1,0 +1,1626 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AlejoMFernandez/kit-demos/main/docs/cliente.schema.json",
+ "id": "el-porta-cafe",
+ "nombre": "El Porta",
+ "pais": "AR",
+ "idioma": "es",
+ "modo": "demo",
+ "whatsapp": "5491144131011",
+ "instagram": "elporta_cafe",
+ "prefijoPedido": "EP",
+ "supabase": {
+  "url": "",
+  "anonKey": ""
+ },
+ "marca": {
+  "logo": "marca/logo-porta.svg",
+  "logoPanel": "marca/logo-porta-toldo.svg",
+  "logoClaro": "marca/logo-porta-toldo.svg",
+  "favicon": "img/favicon.png",
+  "colores": {
+   "fondo": "#FBF9E2",
+   "superficie": "#FFFDF0",
+   "texto": "#243630",
+   "primario": "#3F6F62",
+   "sobrePrimario": "#FBF9E2",
+   "acento": "#CF993C",
+   "sobreAcento": "#243630",
+   "borde": "#243630",
+   "suave": "#56655F"
+  },
+  "fuentes": {
+   "titulos": "'Asap', 'Arial Narrow', sans-serif",
+   "texto": "'Inter Tight', system-ui, sans-serif",
+   "googleFonts": "",
+   "css": "css/fuentes.css"
+  },
+  "estilo": {
+   "forma": "redondeada",
+   "radio": "14px",
+   "sombra": "dura",
+   "borde": "2px solid #243630",
+   "mayusculas": false
+  }
+ },
+ "modulos": {
+  "carta": true,
+  "carrito": true,
+  "reservas": false,
+  "admin": true,
+  "cartaQR": true
+ },
+ "horarios": {
+  "lun": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "mar": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "mie": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "jue": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "vie": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "sab": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ],
+  "dom": [
+   [
+    "08:00",
+    "20:00"
+   ]
+  ]
+ },
+ "pedidos": {
+  "salidas": [
+   "whatsapp"
+  ],
+  "tipos": [
+   "retiro"
+  ],
+  "envio": 0,
+  "minimo": 0,
+  "retiroHoy": {
+   "cadaMin": 15,
+   "prepMin": 10,
+   "asap": true
+  }
+ },
+ "pagos": {
+  "mercadopago": {
+   "endpoint": "https://kit-demos-amf.vercel.app/api/mp-preference",
+   "modo": "sandbox"
+  }
+ },
+ "carta": {
+  "categorias": [
+   {
+    "id": "clasicos",
+    "nombre": "Café de especialidad",
+    "bajada": "Servidos a 65°, fríos o calientes"
+   },
+   {
+    "id": "especiales",
+    "nombre": "Especiales",
+    "bajada": "Lattes, matcha y frappés"
+   },
+   {
+    "id": "laminados",
+    "nombre": "Laminados",
+    "bajada": "Masa madre, fermentación lenta"
+   },
+   {
+    "id": "panificados",
+    "nombre": "Chipas y panes",
+    "bajada": "Nuestros chipas rellenos son todo lo que está bien"
+   },
+   {
+    "id": "brunch",
+    "nombre": "Brunch",
+    "bajada": "Todo el día"
+   },
+   {
+    "id": "combos",
+    "nombre": "Combos",
+    "bajada": "Desayunos y mediodía"
+   },
+   {
+    "id": "mediodia",
+    "nombre": "Mediodía"
+   },
+   {
+    "id": "dulces",
+    "nombre": "Dulces",
+    "bajada": "Cookies, alfas y macarons"
+   },
+   {
+    "id": "pasteleria",
+    "nombre": "Pastelería",
+    "bajada": "Tortas y budines"
+   },
+   {
+    "id": "sintacc",
+    "nombre": "Sin TACC"
+   },
+   {
+    "id": "bebidas",
+    "nombre": "Bebidas frías",
+    "bajada": "Limonadas, smoothies y más"
+   },
+   {
+    "id": "alcohol",
+    "nombre": "Con alcohol"
+   },
+   {
+    "id": "llevar",
+    "nombre": "Para llevar",
+    "bajada": "Café en grano, granola y cajas"
+   }
+  ],
+  "productos": [
+   {
+    "id": "espresso",
+    "categoria": "clasicos",
+    "nombre": "Espresso",
+    "descripcion": "Un shot corto e intenso de nuestro café de especialidad.",
+    "precio": 4800,
+    "foto": "img/c/extraccion.webp",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente (65°)"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "doppio",
+    "categoria": "clasicos",
+    "nombre": "Doppio",
+    "descripcion": "Doble espresso.",
+    "precio": 5200,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente (65°)"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "americano",
+    "categoria": "clasicos",
+    "nombre": "Americano",
+    "descripcion": "Espresso alargado con agua.",
+    "precio": 5300,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente (65°)"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cafe-con-leche",
+    "categoria": "clasicos",
+    "nombre": "Café con leche",
+    "descripcion": "",
+    "precio": 6100,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente (65°)"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     },
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "comun",
+        "nombre": "Común"
+       },
+       {
+        "id": "vegetal",
+        "nombre": "Vegetal",
+        "precio": 1000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "latte",
+    "categoria": "clasicos",
+    "nombre": "Latte",
+    "descripcion": "Espresso con leche cremosa y espuma suave.",
+    "precio": 6000,
+    "foto": "img/c/latte.webp",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente (65°)"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     },
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "comun",
+        "nombre": "Común"
+       },
+       {
+        "id": "vegetal",
+        "nombre": "Vegetal",
+        "precio": 1000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "flat-white",
+    "categoria": "clasicos",
+    "nombre": "Flat white",
+    "descripcion": "Espresso con leche texturizada y una capa finita de espuma.",
+    "precio": 6000,
+    "foto": "img/c/latte-pour.webp",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente (65°)"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     },
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "comun",
+        "nombre": "Común"
+       },
+       {
+        "id": "vegetal",
+        "nombre": "Vegetal",
+        "precio": 1000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "capuccino",
+    "categoria": "clasicos",
+    "nombre": "Capuccino",
+    "descripcion": "",
+    "precio": 6000,
+    "foto": "img/c/capu.webp",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente (65°)"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     },
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "comun",
+        "nombre": "Común"
+       },
+       {
+        "id": "vegetal",
+        "nombre": "Vegetal",
+        "precio": 1000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "capuccino-italiano",
+    "categoria": "clasicos",
+    "nombre": "Capuccino italiano",
+    "descripcion": "Con cacao y canela.",
+    "precio": 6300,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente (65°)"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     },
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "comun",
+        "nombre": "Común"
+       },
+       {
+        "id": "vegetal",
+        "nombre": "Vegetal",
+        "precio": 1000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "iced-tea",
+    "categoria": "clasicos",
+    "nombre": "Iced tea",
+    "descripcion": "",
+    "precio": 5900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "te-hebras",
+    "categoria": "clasicos",
+    "nombre": "Té en hebras",
+    "descripcion": "",
+    "precio": 5900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "chocolatada",
+    "categoria": "clasicos",
+    "nombre": "Chocolatada",
+    "descripcion": "",
+    "precio": 7400,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente (65°)"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "extra-shot",
+    "categoria": "clasicos",
+    "nombre": "Extra shot de café",
+    "descripcion": "Para sumarle a cualquier café.",
+    "precio": 2900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "espresso-tonic",
+    "categoria": "especiales",
+    "nombre": "Espresso tonic",
+    "descripcion": "Café, tónica, naranja en almíbar, hielo y rodaja de naranja.",
+    "precio": 7100,
+    "foto": "img/c/espresso-tonic.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "mocha",
+    "categoria": "especiales",
+    "nombre": "Mocha",
+    "descripcion": "Espresso, chocolate y leche.",
+    "precio": 7100,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente (65°)"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     },
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "comun",
+        "nombre": "Común"
+       },
+       {
+        "id": "vegetal",
+        "nombre": "Vegetal",
+        "precio": 1000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "vainilla-latte",
+    "categoria": "especiales",
+    "nombre": "Vainilla latte",
+    "descripcion": "",
+    "precio": 7500,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente (65°)"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     },
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "comun",
+        "nombre": "Común"
+       },
+       {
+        "id": "vegetal",
+        "nombre": "Vegetal",
+        "precio": 1000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "pistacho-latte",
+    "categoria": "especiales",
+    "nombre": "Pistacho latte",
+    "descripcion": "",
+    "precio": 7500,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente (65°)"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     },
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "comun",
+        "nombre": "Común"
+       },
+       {
+        "id": "vegetal",
+        "nombre": "Vegetal",
+        "precio": 1000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cinnamon-latte",
+    "categoria": "especiales",
+    "nombre": "Cinnamon latte",
+    "descripcion": "",
+    "precio": 7500,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente (65°)"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     },
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "comun",
+        "nombre": "Común"
+       },
+       {
+        "id": "vegetal",
+        "nombre": "Vegetal",
+        "precio": 1000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cafe-marroc",
+    "categoria": "especiales",
+    "nombre": "Café marroc",
+    "descripcion": "",
+    "precio": 7400,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente (65°)"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "chai-latte",
+    "categoria": "especiales",
+    "nombre": "Chai latte",
+    "descripcion": "",
+    "precio": 7500,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente (65°)"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     },
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "comun",
+        "nombre": "Común"
+       },
+       {
+        "id": "vegetal",
+        "nombre": "Vegetal",
+        "precio": 1000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "matcha-latte",
+    "categoria": "especiales",
+    "nombre": "Matcha latte",
+    "descripcion": "Té matcha con leche.",
+    "precio": 7500,
+    "foto": "img/c/matcha.webp",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "temp",
+      "nombre": "Temperatura",
+      "valores": [
+       {
+        "id": "caliente",
+        "nombre": "Caliente (65°)"
+       },
+       {
+        "id": "frio",
+        "nombre": "Frío"
+       }
+      ]
+     },
+     {
+      "id": "leche",
+      "nombre": "Leche",
+      "valores": [
+       {
+        "id": "comun",
+        "nombre": "Común"
+       },
+       {
+        "id": "vegetal",
+        "nombre": "Vegetal",
+        "precio": 1000
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "strawberry-matcha",
+    "categoria": "especiales",
+    "nombre": "Strawberry matcha latte",
+    "descripcion": "Leche de almendras, té matcha y sirup de frutillas artesanal.",
+    "precio": 8500,
+    "foto": "img/c/strawberry-matcha.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "frappe-chocolate",
+    "categoria": "especiales",
+    "nombre": "Frappuccino chocolate",
+    "descripcion": "",
+    "precio": 8000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "frappe-ddl",
+    "categoria": "especiales",
+    "nombre": "Frappuccino dulce de leche",
+    "descripcion": "",
+    "precio": 8000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "frappe-pistacho",
+    "categoria": "especiales",
+    "nombre": "Frappuccino pistacho",
+    "descripcion": "",
+    "precio": 8000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "frappe-marroc",
+    "categoria": "especiales",
+    "nombre": "Frappuccino marroc",
+    "descripcion": "",
+    "precio": 8000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "medialuna",
+    "categoria": "laminados",
+    "nombre": "Medialuna",
+    "descripcion": "",
+    "precio": 3000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "medialuna-rellena",
+    "categoria": "laminados",
+    "nombre": "Medialuna dulce de leche o pastelera",
+    "descripcion": "",
+    "precio": 4400,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "croissant",
+    "categoria": "laminados",
+    "nombre": "Croissant",
+    "descripcion": "",
+    "precio": 4900,
+    "foto": "img/c/croissants.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "croissant-relleno",
+    "categoria": "laminados",
+    "nombre": "Croissant dulce de leche o pastelera",
+    "descripcion": "",
+    "precio": 6100,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "palmerita",
+    "categoria": "laminados",
+    "nombre": "Palmerita",
+    "descripcion": "",
+    "precio": 4900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "pain-au-chocolat",
+    "categoria": "laminados",
+    "nombre": "Pain au chocolat",
+    "descripcion": "",
+    "precio": 5900,
+    "foto": "img/c/pain.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "roll-canela",
+    "categoria": "laminados",
+    "nombre": "Roll de canela",
+    "descripcion": "",
+    "precio": 6200,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "roll-nutella",
+    "categoria": "laminados",
+    "nombre": "Roll de nutella",
+    "descripcion": "",
+    "precio": 6200,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "chipa",
+    "categoria": "panificados",
+    "nombre": "Chipa",
+    "descripcion": "Recién salido del horno.",
+    "precio": 5600,
+    "foto": "img/c/chipas.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "chipa-sandwich",
+    "categoria": "panificados",
+    "nombre": "Chipa sándwich",
+    "descripcion": "Chipa relleno de jamón y queso.",
+    "precio": 10000,
+    "foto": "img/c/chipa-horno.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "scon-queso",
+    "categoria": "panificados",
+    "nombre": "Scon de queso",
+    "descripcion": "",
+    "precio": 5000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "scon-sandwich",
+    "categoria": "panificados",
+    "nombre": "Scon sándwich",
+    "descripcion": "",
+    "precio": 8000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "pan-campo",
+    "categoria": "panificados",
+    "nombre": "Pan de campo",
+    "descripcion": "",
+    "precio": 8800,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "pan-integral",
+    "categoria": "panificados",
+    "nombre": "Pan de campo integral",
+    "descripcion": "",
+    "precio": 12700,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "pan-brioche",
+    "categoria": "panificados",
+    "nombre": "Pan brioche",
+    "descripcion": "",
+    "precio": 14500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "tostadas",
+    "categoria": "brunch",
+    "nombre": "Tostadas",
+    "descripcion": "Pan de masa madre, mermelada y queso.",
+    "precio": 8300,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "medialuna-jyq",
+    "categoria": "brunch",
+    "nombre": "Medialuna jamón y queso",
+    "descripcion": "",
+    "precio": 6000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "croissant-jyq",
+    "categoria": "brunch",
+    "nombre": "Croissant jamón y queso",
+    "descripcion": "",
+    "precio": 7200,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "yoghurt",
+    "categoria": "brunch",
+    "nombre": "Yoghurt con granola y frutas de estación",
+    "descripcion": "",
+    "precio": 10800,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "avocado-croissant",
+    "categoria": "brunch",
+    "nombre": "Avocado croissant",
+    "descripcion": "Palta, huevo poché, cherry y semillas.",
+    "precio": 16300,
+    "foto": "img/c/avocado-croissant.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "avocado-toast",
+    "categoria": "brunch",
+    "nombre": "Avocado toast",
+    "descripcion": "Sobre pan de masa madre.",
+    "precio": 14900,
+    "foto": "img/c/avocado-toast.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "american-toast",
+    "categoria": "brunch",
+    "nombre": "American toast",
+    "descripcion": "Huevos revueltos y panceta.",
+    "precio": 11500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "tostado",
+    "categoria": "brunch",
+    "nombre": "Tostado de jamón y queso",
+    "descripcion": "",
+    "precio": 10500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "club-sandwich",
+    "categoria": "brunch",
+    "nombre": "Club sandwich",
+    "descripcion": "Pollo, queso, tomate, lechuga, panceta, verdeo, jamón y alioli en pan brioche.",
+    "precio": 16300,
+    "foto": "img/c/club.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "tuna-sandwich",
+    "categoria": "brunch",
+    "nombre": "Tuna sandwich",
+    "descripcion": "",
+    "precio": 16300,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "focaccia-sandwich",
+    "categoria": "brunch",
+    "nombre": "Focaccia sandwich",
+    "descripcion": "Cherry, mozzarella y pesto.",
+    "precio": 13100,
+    "foto": "img/c/focaccia.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "omelette",
+    "categoria": "brunch",
+    "nombre": "Omelette de jamón y queso",
+    "descripcion": "Con pan de campo.",
+    "precio": 12600,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "combo-1",
+    "categoria": "combos",
+    "nombre": "#1 American",
+    "descripcion": "Café con leche o té · huevos revueltos y panceta · pan integral de masa madre · jugo de naranja 500 ml.",
+    "precio": 22700,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "combo-2",
+    "categoria": "combos",
+    "nombre": "#2 Natural",
+    "descripcion": "Café con leche o té · yoghurt con fruta y granola · jugo de naranja 500 ml.",
+    "precio": 21400,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "combo-3",
+    "categoria": "combos",
+    "nombre": "#3 Clásico",
+    "descripcion": "Café con leche o té · 2 medialunas · jugo de naranja 500 ml.",
+    "precio": 16400,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "combo-4",
+    "categoria": "combos",
+    "nombre": "#4 Mediodía",
+    "descripcion": "Tarta o ensalada · agua o gaseosa · doppio, espresso o té · macaron.",
+    "precio": 30200,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "promo-brunch",
+    "categoria": "combos",
+    "nombre": "Promo brunch",
+    "descripcion": "2 infusiones · tostada o yoghurt con granola · avocado toast o tostado de jamón y queso · torta a elección (key lime pie, manzana o cheesecake).",
+    "precio": 40300,
+    "foto": "img/c/brunch.webp",
+    "etiquetas": [
+     "casa"
+    ]
+   },
+   {
+    "id": "cesar",
+    "categoria": "mediodia",
+    "nombre": "Ensalada César",
+    "descripcion": "",
+    "precio": 12500,
+    "foto": "",
+    "etiquetas": [],
+    "variantes": [
+     {
+      "id": "sola",
+      "nombre": "Clásica",
+      "precio": 12500
+     },
+     {
+      "id": "pollo",
+      "nombre": "Con pollo",
+      "precio": 18000
+     }
+    ]
+   },
+   {
+    "id": "ensalada-peras",
+    "categoria": "mediodia",
+    "nombre": "Ensalada de peras",
+    "descripcion": "Rúcula, peras, roquefort y nueces.",
+    "precio": 13600,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "tarta",
+    "categoria": "mediodia",
+    "nombre": "Tarta",
+    "descripcion": "Consultá la variedad del día.",
+    "precio": 13000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "toston-hummus",
+    "categoria": "mediodia",
+    "nombre": "Tostón de hummus",
+    "descripcion": "",
+    "precio": 9800,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "cannele",
+    "categoria": "dulces",
+    "nombre": "Cannelé",
+    "descripcion": "",
+    "precio": 5500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "cookie",
+    "categoria": "dulces",
+    "nombre": "Cookie",
+    "descripcion": "Naranja y membrillo, pistacho, marroc, chocolate o dubai.",
+    "precio": 6000,
+    "foto": "",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "gusto",
+      "nombre": "Gusto",
+      "valores": [
+       {
+        "id": "naranja-y-membrillo",
+        "nombre": "Naranja y membrillo"
+       },
+       {
+        "id": "pistacho",
+        "nombre": "Pistacho"
+       },
+       {
+        "id": "marroc",
+        "nombre": "Marroc"
+       },
+       {
+        "id": "chocolate",
+        "nombre": "Chocolate"
+       },
+       {
+        "id": "dubai",
+        "nombre": "Dubai"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "cookie-manteca",
+    "categoria": "dulces",
+    "nombre": "Cookie de manteca",
+    "descripcion": "",
+    "precio": 2000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "macaron",
+    "categoria": "dulces",
+    "nombre": "Macaron",
+    "descripcion": "Caramel, pistacho, frutos rojos o chocolate.",
+    "precio": 5100,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "alf-almendras",
+    "categoria": "dulces",
+    "nombre": "Alfajor de almendras",
+    "descripcion": "",
+    "precio": 6000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "alf-frutos",
+    "categoria": "dulces",
+    "nombre": "Alfajor de frutos rojos",
+    "descripcion": "",
+    "precio": 6000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "alfa-cookie",
+    "categoria": "dulces",
+    "nombre": "Alfa-cookie",
+    "descripcion": "Chocolate, pistacho, rocklets, frutos rojos, dulce de leche y pasta de maní, naranja y chocolate.",
+    "precio": 7100,
+    "foto": "img/c/cookies.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "budin",
+    "categoria": "pasteleria",
+    "nombre": "Budín",
+    "descripcion": "Frutos rojos, chocolate y banana o naranja.",
+    "precio": 6000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "torta-manzana",
+    "categoria": "pasteleria",
+    "nombre": "Torta de manzana",
+    "descripcion": "",
+    "precio": 10700,
+    "foto": "img/c/torta.webp",
+    "etiquetas": []
+   },
+   {
+    "id": "cheesecake",
+    "categoria": "pasteleria",
+    "nombre": "Cheesecake de frutos rojos",
+    "descripcion": "",
+    "precio": 10900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "key-lime",
+    "categoria": "pasteleria",
+    "nombre": "Key lime pie",
+    "descripcion": "",
+    "precio": 10900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "torta-chocolate",
+    "categoria": "pasteleria",
+    "nombre": "Torta de chocolate",
+    "descripcion": "",
+    "precio": 12000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "brownie",
+    "categoria": "pasteleria",
+    "nombre": "Brownie",
+    "descripcion": "",
+    "precio": 6500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "carrot",
+    "categoria": "pasteleria",
+    "nombre": "Carrot cake",
+    "descripcion": "",
+    "precio": 10900,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "cuadrado-sintacc",
+    "categoria": "sintacc",
+    "nombre": "Cuadrado",
+    "descripcion": "Coco, dulce de leche o lemonie.",
+    "precio": 12000,
+    "foto": "",
+    "etiquetas": [
+     "sintacc"
+    ]
+   },
+   {
+    "id": "carrot-sintacc",
+    "categoria": "sintacc",
+    "nombre": "Carrot cake",
+    "descripcion": "",
+    "precio": 12000,
+    "foto": "",
+    "etiquetas": [
+     "sintacc"
+    ]
+   },
+   {
+    "id": "brownie-sintacc",
+    "categoria": "sintacc",
+    "nombre": "Brownie",
+    "descripcion": "",
+    "precio": 12000,
+    "foto": "",
+    "etiquetas": [
+     "sintacc"
+    ]
+   },
+   {
+    "id": "tostado-sintacc",
+    "categoria": "sintacc",
+    "nombre": "Tostado de jamón y queso",
+    "descripcion": "",
+    "precio": 13100,
+    "foto": "",
+    "etiquetas": [
+     "sintacc"
+    ]
+   },
+   {
+    "id": "agua",
+    "categoria": "bebidas",
+    "nombre": "Agua con o sin gas",
+    "descripcion": "",
+    "precio": 4500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "gaseosa",
+    "categoria": "bebidas",
+    "nombre": "Gaseosa",
+    "descripcion": "",
+    "precio": 4500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "agua-saborizada",
+    "categoria": "bebidas",
+    "nombre": "Agua saborizada",
+    "descripcion": "",
+    "precio": 4000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "kombucha",
+    "categoria": "bebidas",
+    "nombre": "Kombucha",
+    "descripcion": "",
+    "precio": 6100,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "tonica",
+    "categoria": "bebidas",
+    "nombre": "Agua tónica 269 ml",
+    "descripcion": "",
+    "precio": 4400,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "heineken-00",
+    "categoria": "bebidas",
+    "nombre": "Heineken 0.0",
+    "descripcion": "",
+    "precio": 5000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "jugo",
+    "categoria": "bebidas",
+    "nombre": "Jugo de naranja natural 500 ml",
+    "descripcion": "",
+    "precio": 7000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "pomelada",
+    "categoria": "bebidas",
+    "nombre": "Pomelada pink",
+    "descripcion": "",
+    "precio": 6500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "limonada-menta",
+    "categoria": "bebidas",
+    "nombre": "Limonada menta y jengibre",
+    "descripcion": "",
+    "precio": 6500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "limonada-maracuya",
+    "categoria": "bebidas",
+    "nombre": "Limonada de maracuyá",
+    "descripcion": "",
+    "precio": 6500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "smoothie-tropical",
+    "categoria": "bebidas",
+    "nombre": "Smoothie maracuyá, mango y ananá",
+    "descripcion": "",
+    "precio": 7100,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "smoothie-frutos",
+    "categoria": "bebidas",
+    "nombre": "Smoothie de frutos rojos",
+    "descripcion": "",
+    "precio": 7100,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "licuado",
+    "categoria": "bebidas",
+    "nombre": "Licuado",
+    "descripcion": "",
+    "precio": 7100,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "heineken",
+    "categoria": "alcohol",
+    "nombre": "Heineken 330 ml",
+    "descripcion": "",
+    "precio": 5000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "aperol",
+    "categoria": "alcohol",
+    "nombre": "Aperol spritz o tonic",
+    "descripcion": "",
+    "precio": 8300,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "gin-espresso",
+    "categoria": "alcohol",
+    "nombre": "Gin tonic espresso",
+    "descripcion": "",
+    "precio": 8300,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "fernet",
+    "categoria": "alcohol",
+    "nombre": "Fernet Branca",
+    "descripcion": "",
+    "precio": 8300,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "vermu",
+    "categoria": "alcohol",
+    "nombre": "Vermú Vesta blanco o rosso",
+    "descripcion": "",
+    "precio": 8300,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "campari",
+    "categoria": "alcohol",
+    "nombre": "Campari",
+    "descripcion": "",
+    "precio": 8300,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "cafe-grano",
+    "categoria": "llevar",
+    "nombre": "Café en grano o molido · 250 g",
+    "descripcion": "Consultá el origen del momento y el precio.",
+    "precio": null,
+    "foto": "img/c/grano.webp",
+    "etiquetas": [],
+    "opciones": [
+     {
+      "id": "molienda",
+      "nombre": "Molienda",
+      "valores": [
+       {
+        "id": "grano",
+        "nombre": "En grano"
+       },
+       {
+        "id": "molido",
+        "nombre": "Molido"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "id": "granola",
+    "categoria": "llevar",
+    "nombre": "Granola 250 g",
+    "descripcion": "",
+    "precio": 8200,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "caja-cookies",
+    "categoria": "llevar",
+    "nombre": "Caja de cookies 6×5",
+    "descripcion": "",
+    "precio": 30000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "caja-alfa",
+    "categoria": "llevar",
+    "nombre": "Caja de alfa-cookies 6×5",
+    "descripcion": "",
+    "precio": 35500,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "caja-macarons",
+    "categoria": "llevar",
+    "nombre": "Caja de macarons 7×6",
+    "descripcion": "",
+    "precio": 36000,
+    "foto": "",
+    "etiquetas": []
+   },
+   {
+    "id": "caja-macarons-9",
+    "categoria": "llevar",
+    "nombre": "Caja de 9 macarons",
+    "descripcion": "20 % off.",
+    "precio": 43200,
+    "foto": "img/c/caja.webp",
+    "etiquetas": []
+   }
+  ]
+ },
+ "textos": {
+  "tuPedido": "Tu pedido",
+  "verPedido": "Ver pedido",
+  "agregar": "Sumar",
+  "carritoVacioSub": "Elegí algo de la carta o pasá un café por el porta.",
+  "waPedido": "Hola {negocio}! Quiero pedir para retirar en Riobamba 962:",
+  "retiro": "Retiro en Riobamba 962",
+  "pedidoListo": "¡Listo! Te esperamos en Riobamba 962",
+  "porWhatsapp": "Pedir por WhatsApp"
+ }
+}
